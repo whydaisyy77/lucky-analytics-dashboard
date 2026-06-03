@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(which node *)",
+      "Read(//usr/local/bin/**)",
+      "Bash(find /usr /opt /Applications ~/Library /home -name \"node\" -type f 2>/dev/null | head -10; find / -maxdepth 6 -name \"npm\" -type f 2>/dev/null | head -5)",
+      "Read(//usr/**)",
+      "Read(//Users/xxxx/**)",
+      "Read(//opt/homebrew/**)",
+      "Bash(ls /opt/ 2>/dev/null; ls /usr/local/ 2>/dev/null; ls /usr/local/lib/ 2>/dev/null | head -10)",
+      "Read(//opt/**)",
+      "Bash(ls /opt/Homebrew/Cellar 2>/dev/null | grep -iE \"node|bun\"; ls /usr/local/Cellar 2>/dev/null | grep -iE \"node|bun\"; find /Applications -name \"node\" -maxdepth 8 2>/dev/null | head -5; find /Library -name \"node\" -maxdepth 6 -type f 2>/dev/null | head -5)",
+      "Read(//Applications/**)",
+      "Read(//Library/**)",
+      "Bash(/Applications/Cursor.app/Contents/Resources/app/resources/helpers/node -e 'const {execFileSync} = require\\('\\\\''child_process'\\\\''\\); const npmPath = require.resolve\\('\\\\''npm/bin/npm-cli.js'\\\\''\\); console.log\\(npmPath\\);')",
+      "Bash(/Applications/Cursor.app/Contents/Resources/app/resources/helpers/node -e 'console.log\\(process.execPath\\); console.log\\(require\\('\\\\''module'\\\\''\\).globalPaths\\); ')",
+      "Bash(find / -maxdepth 8 -name \"npm-cli.js\")",
+      "Bash(curl -fsSL https://bun.sh/install)",
+      "Bash(bash)",
+      "Bash(/Users/xxxx/.bun/bin/bun --version)",
+      "Bash(/Users/xxxx/.bun/bin/bun install *)",
+      "Bash(/Users/xxxx/.bun/bin/bun run *)",
+      "Read(//tmp/**)"
+    ]
+  }
+}
